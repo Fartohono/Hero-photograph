@@ -1,0 +1,121 @@
+.container {
+  outline: 1px solid red;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.photo-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 64px;
+  background: #faf7f2;
+}
+
+.photo-hero__image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 24px;
+}
+.photo-hero__eyebrow {
+  color: #000;
+  font-family: Inter;
+  font-size: 14.6px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  padding-bottom: 16px;
+}
+.photo-hero__title {
+  color: #000;
+  font-family: Inter;
+  font-size: 28.8px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  padding-bottom: 16px;
+}
+.photo-hero__text {
+  color: #000;
+  font-family: Inter;
+  font-size: 14.1px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  padding-bottom: 16px;
+}
+.photo-hero__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.button--primary {
+  background: #9a6d4b;
+  color: #fff;
+  font-family: Inter;
+  font-size: 14.1px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  display: flex;
+  padding: 12px 18px;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  border-radius: 10px;
+  background: #9a6d4b;
+}
+
+.button--secondary {
+  display: flex;
+  padding: 13px 19px;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  border-radius: 10px;
+  border: 1px solid #9a6d4b;
+  color: #6f4d35;
+  font-family: Inter;
+  font-size: 14.4px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button:focus-visible {
+  outline: 3px solid #e7c7ad;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .photo-hero {
+    grid-template-columns: 1fr;
+    padding: 32px 20px;
+    gap: 28px;
+  }
+  .photo-hero__image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+
+    border-radius: 24px;
+  }
+  .photo-hero__image {
+    height: 300px;
+  }
+}
